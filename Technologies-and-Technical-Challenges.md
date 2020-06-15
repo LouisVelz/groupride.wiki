@@ -7,4 +7,4 @@ GroupRide is built using **MERN**Stack.
 
 ## Technical Challenges
 
-Using Google's Map API to locate created events based on their set location. The ideal case would be that the map would be able to search events within the radius of the user's location and show live updates for event creation. We are limiting our geographical scope to the city of New York and manually seed data.
+Using Google's Map API to locate created events based on their set location. The ideal case would be that the map would be able to search events within the radius of the user's location and show live updates for event creation. The app will be able to use globally, as limitations would be interface languages support.
